@@ -125,4 +125,9 @@ Using the **ANOVA F‑test Excellent feature subset**, the final external test�
 | Recall    | 0.91    | 0.91 |
 | F1‑score  | 0.92    | 0.92 |
 
+<img width="800" height="700" alt="xgb_roc_curve_test" src="https://github.com/user-attachments/assets/13c1e4b9-7ae9-44dc-b33b-2b293b69eef9" />
+<img width="800" height="700" alt="mlp_roc_curve_test" src="https://github.com/user-attachments/assets/737d65dd-e637-4c54-bfe7-045bb69878c8" />
+
+
+
 
