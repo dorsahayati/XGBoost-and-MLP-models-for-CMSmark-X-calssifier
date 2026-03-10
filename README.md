@@ -129,5 +129,9 @@ Using the **ANOVA Fâ€‘test Excellent feature subset**, the final external testâ€
 <img width="800" height="700" alt="mlp_roc_curve_test" src="https://github.com/user-attachments/assets/737d65dd-e637-4c54-bfe7-045bb69878c8" />
 
 
+## Contributing
+Contributions are welcome! Please open an issue or submit a pull request for any enhancements or bug fixes.
 
+## License
+This project is licensed under the MIT License. See the LICENSE file for details.
 
